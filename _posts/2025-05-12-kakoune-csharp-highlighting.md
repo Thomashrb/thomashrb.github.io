@@ -12,7 +12,7 @@ However to my suprise I found that csharp was not one of the syntax highlighters
 #### 10 minutes later
 
 Initially when I [confirmed that this was the case](https://github.com/mawww/kakoune/issues/4354) I thought it would be a slog to add syntax,
-but following the suggestion in this ticket and just adapting the java syntax it turns out I could have syntax highlighting working
+but following the suggestion in [this](https://github.com/mawww/kakoune/issues/4354) ticket and just adapting the java syntax it turns out I could have syntax highlighting working
 very quickly.
 
 ![]({{site.baseurl}}/assets/img/csharp_kak_highlight.jpg)
